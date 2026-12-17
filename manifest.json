@@ -1,12 +1,12 @@
 {
  "what": "terminal export of an append-only transparency log",
  "origin": "markovianprotocol.com/log",
- "final_tree_size": 15932,
- "final_root_b64": "kkEYu/CuH2U+lbTAU4cmojT8WC7DwgrmHM20Dl5Ps7U=",
- "leaves_exported": 15932,
+ "final_tree_size": 15933,
+ "final_root_b64": "78D61EcVTWUjOUmlnpDagh9vB/URhuDeG9uW4COemHQ=",
+ "leaves_exported": 15933,
  "checkpoint_lines": 19,
- "anchored_checkpoints": 3180,
- "exported_at_unix": 1797468610,
+ "anchored_checkpoints": 3181,
+ "exported_at_unix": 1797472204,
  "verify": "python3 verify_export.py  (stdlib only, no network)",
  "proves": [
   "that these leaf bytes, in this order, produce the final root",
@@ -14,7 +14,7 @@
   "that the listed witnesses cosigned the same root from size 250 onward - the 41 anchored checkpoints below that size carry no cosignature and rest on the log's own key alone",
   "that any receipt naming an index <= final_tree_size can be rechecked against this frozen tree",
   "that every anchored checkpoint in anchors/ is a prefix of these exact leaves - its root equals the recomputed root at its own stated size, under a verifying log signature - so the whole anchored history is tied to these bytes rather than only the final head",
-  "that every cosignature in anchors/ names a verifier key shipped inside this bundle - 26234 Ed25519 lines against witness_keys.json and 6509 ML-DSA-44 lines against pq_keys.json - so nothing here needs a network, or our word, to check"
+  "that every cosignature in anchors/ names a verifier key shipped inside this bundle - 26243 Ed25519 lines against witness_keys.json and 6512 ML-DSA-44 lines against pq_keys.json - so nothing here needs a network, or our word, to check"
  ],
  "does_not_prove": [
   "that the recorded claims are true",
